@@ -46,6 +46,7 @@ Please read [CONTRIBUTING](./CONTRIBUTING.md) if you wish to add tools or resour
 * [Probing / Port Scan - Dataset ](https://github.com/gubertoli/ProbingDataset)
 * [Aegean Wireless Intrusion Dataset (AWID)](http://icsdweb.aegean.gr/awid/)
 * [BODMAS PE Malware Dataset](https://whyisyoung.github.io/BODMAS/)
+* [SpecStream](https://specstream.ai/data) : Live web data engine indexing legal subprocessor disclosures, SEC Form ADV/D filings, and 17M+ structured datasets with source URLs.
 
 ## [↑](#table-of-contents) Papers
 
